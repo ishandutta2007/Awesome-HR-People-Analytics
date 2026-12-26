@@ -65,56 +65,56 @@ The global **HR & People Analytics** market is estimated at **$3.5B–$4.5B+ in 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Apache-2.0 enterprise data exploration and BI platform featuring 40+ interactive chart types, Row-Level Security (RLS) for department managers, SQL Lab, and executive people-analytics dashboards.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   AGPL-3.0 self-service BI and analytics platform enabling HR business partners to build drill-through headcount, turnover, and recruiting funnel dashboards without SQL.
 
-- **[SHAP (`shap/shap`)](https://github.com/shap/shap)** [![GitHub Stars](https://img.shields.io/github/stars/shap/shap?style=social&color=white)](https://github.com/shap/shap/stargazers)  
+- **[SHAP (`shap/shap`)](https://github.com/shap/shap)** [![GitHub_Stars](https://img.shields.io/github/stars/shap/shap?style=social&color=white)](https://github.com/shap/shap/stargazers)  
   MIT-licensed explainable AI library quantifying feature contributions (e.g., tenure, manager changes, compa-ratio) in employee attrition and performance models.
 
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   ELv2 / MIT open-source ELT platform syncing incremental data from BambooHR, Workday, Greenhouse, Lever, Gusto, and ADP into PostgreSQL, Snowflake, or DuckDB for unified people analytics.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Apache-2.0 open-source semantic layer and headless BI API centralizing governed people-analytics metric definitions, role-based access rules, and pre-aggregation caching.
 
-- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   AGPL-3.0 modern open-source experience and survey platform (Culture Amp / Peakon pulse alternative) supporting anonymous eNPS, onboarding, and exit surveys with automated analytics.
 
-- **[Frappe HR (`frappe/hrms`) & Frappe Insights (`frappe/insights`)](https://github.com/frappe/hrms)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`) & Frappe Insights (`frappe/insights`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 / AGPL-3.0 100% open-source HR suite paired with Frappe Insights BI offering interactive org charts, recruitment funnel analytics, attendance heatmaps, and payroll reports.
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   MIT-licensed BI-as-code framework turning SQL queries and Markdown into reproducible monthly board-level People & Compensation reports powered by DuckDB WASM.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   MIT-licensed open-source Looker alternative built natively on dbt allowing people-analytics engineers to define governed HR metrics in YAML and expose self-service dashboards.
 
-- **[dlt - data load tool (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt - data load tool (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Apache-2.0 lightweight Python ELT library enabling people-analytics teams to ingest HRIS, ATS, and survey APIs with automatic schema evolution and state tracking.
 
-- **[LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub Stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+- **[LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub_Stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
   GPL-2.0 enterprise-proven open-source survey and statistical analysis suite used for large-scale 360-degree feedback, employee engagement, and organizational climate studies.
 
-- **[lifelines (`CamDavidsonPilon/lifelines`)](https://github.com/CamDavidsonPilon/lifelines)** [![GitHub Stars](https://img.shields.io/github/stars/CamDavidsonPilon/lifelines?style=social&color=white)](https://github.com/CamDavidsonPilon/lifelines/stargazers)  
+- **[lifelines (`CamDavidsonPilon/lifelines`)](https://github.com/CamDavidsonPilon/lifelines)** [![GitHub_Stars](https://img.shields.io/github/stars/CamDavidsonPilon/lifelines?style=social&color=white)](https://github.com/CamDavidsonPilon/lifelines/stargazers)  
   MIT-licensed Python survival analysis library widely used by people-analytics data scientists to model employee tenure, Kaplan-Meier retention curves, and Cox proportional-hazards attrition risk.
 
-- **[Fairlearn (`fairlearn/fairlearn`)](https://github.com/fairlearn/fairlearn)** [![GitHub Stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social&color=white)](https://github.com/fairlearn/fairlearn/stargazers)  
+- **[Fairlearn (`fairlearn/fairlearn`)](https://github.com/fairlearn/fairlearn)** [![GitHub_Stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social&color=white)](https://github.com/fairlearn/fairlearn/stargazers)  
   MIT-licensed Python toolkit created at Microsoft for assessing and mitigating demographic fairness and bias in compensation equity, promotion, and hiring models.
 
-- **[d3-org-chart (`bumbeishvili/org-chart`)](https://github.com/bumbeishvili/org-chart)** [![GitHub Stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
+- **[d3-org-chart (`bumbeishvili/org-chart`)](https://github.com/bumbeishvili/org-chart)** [![GitHub_Stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
   MIT-licensed highly customizable D3.js organizational chart library powering interactive, zoomable, searchable hierarchy and span-of-control visualizations (ChartHop-style UIs).
 
 ### 🧩 Additional Strong Open-Source Options
 
-- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) — Real-time operational people-ops dashboards tracking helpdesk SLAs, recruiting velocity, and attendance trends.
-- **[Scikit-Learn (`scikit-learn/scikit-learn`)](https://github.com/scikit-learn/scikit-learn)** [![GitHub Stars](https://img.shields.io/github/stars/scikit-learn/scikit-learn?style=social&color=white)](https://github.com/scikit-learn/scikit-learn/stargazers) — Interpretable clustering, attrition classification, and workforce segmentation pipelines.
-- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers) — Fast, local in-process SQL analytics over exported HRIS Parquet/CSV snapshots without heavy warehouse infrastructure.
-- **[dbt-core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers) — Transforming raw HRIS, ATS, and survey tables into clean, tested dimensional people-analytics data marts (`dim_employees`, `fact_attrition`).
-- **[PyOD (`yzhao062/pyod`)](https://github.com/yzhao062/pyod)** [![GitHub Stars](https://img.shields.io/github/stars/yzhao062/pyod?style=social&color=white)](https://github.com/yzhao062/pyod/stargazers) — Compensation outlier detection and anomaly scoring across pay bands.
-- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers) — Automatically anonymizing and pseudonymizing employee PII (names, IDs, emails) before feeding HR datasets into BI tools or ML models.
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) — Real-time operational people-ops dashboards tracking helpdesk SLAs, recruiting velocity, and attendance trends.
+- **[Scikit-Learn (`scikit-learn/scikit-learn`)](https://github.com/scikit-learn/scikit-learn)** [![GitHub_Stars](https://img.shields.io/github/stars/scikit-learn/scikit-learn?style=social&color=white)](https://github.com/scikit-learn/scikit-learn/stargazers) — Interpretable clustering, attrition classification, and workforce segmentation pipelines.
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers) — Fast, local in-process SQL analytics over exported HRIS Parquet/CSV snapshots without heavy warehouse infrastructure.
+- **[dbt-core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers) — Transforming raw HRIS, ATS, and survey tables into clean, tested dimensional people-analytics data marts (`dim_employees`, `fact_attrition`).
+- **[PyOD (`yzhao062/pyod`)](https://github.com/yzhao062/pyod)** [![GitHub_Stars](https://img.shields.io/github/stars/yzhao062/pyod?style=social&color=white)](https://github.com/yzhao062/pyod/stargazers) — Compensation outlier detection and anomaly scoring across pay bands.
+- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers) — Automatically anonymizing and pseudonymizing employee PII (names, IDs, emails) before feeding HR datasets into BI tools or ML models.
 
 ## ⭐ Star History
 
